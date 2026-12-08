@@ -1,4 +1,4 @@
-{% set version = "0.1.4" %}
+{% set version = "0.1.5" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/fastglm_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/fastglm/fastglm_{{ version }}.tar.gz
-  sha256: ee61facc592c46cc4b42a92607fda99df82cd40405bd4ec4aab37e1f24348d51
+  sha256: 197ec4fa2304293cd0321141e96415eb7110e0d6494d3d5758726272b65e530e
 
 build:
   number: 0
