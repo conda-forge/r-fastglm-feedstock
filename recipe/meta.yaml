@@ -3,7 +3,7 @@
 
 package:
   name: r-fastglm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ee61facc592c46cc4b42a92607fda99df82cd40405bd4ec4aab37e1f24348d51
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
